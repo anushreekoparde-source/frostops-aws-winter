@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+backend/node_modules
+backend/dist
+backend/incidents_db.json
+backend/lambda-deploy.zip
+.env
+backend/.env
+.env.local
+*.local
+.DS_Store
